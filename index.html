@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Погодний Віджет</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div class="weather-widget">
+        <div class="widget-header">
+            <div>
+                <h2 id="city-name">Завантаження...</h2>
+                <p id="current-date">-- --, ----</p>
+            </div>
+            <div class="last-update">
+                <span>Оновлено:</span>
+                <p id="update-time">--:--</p>
+                <button id="refresh-btn" title="Оновити">↻</button>
+            </div>
+        </div>
+
+        <div class="widget-main">
+            <div class="main-left">
+                <p id="current-time">--:--</p>
+                <div class="weather-details-small">
+                    <p>Схід сонця: <span id="sunrise-time">--:--</span></p>
+                    <p>Вологість: <span id="humidity">--</span>%</p>
+                    <p>Тиск: <span id="pressure">----</span> hPa</p>
+                    <p>Вітер: <span id="wind">--</span> km/h</p>
+                </div>
+            </div>
+            <div class="main-right">
+                <img id="weather-icon" src="https://openweathermap.org/img/wn/01d@4x.png" alt="Іконка погоди">
+                <p id="temperature">--°C</p>
+                <p id="weather-description">-----</p>
+                <p class="feels-like">Відчувається як: <span id="feels-like">--</span>°C</p>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

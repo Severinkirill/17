@@ -1,0 +1,112 @@
+@import url('https://fonts.googleapis.com/css2?family=Comic+Relief:wght@400;700&display=swap');
+body {
+    font-family: "Comic Relief", system-ui;
+    background-color: #f0f4f8;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+.weather-widget {
+    background: linear-gradient(135deg, #2c3e50, #34495e);
+    color: white;
+    width: 550px;
+    border-radius: 20px;
+    padding: 25px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+}
+
+.widget-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+    padding-bottom: 15px;
+    margin-bottom: 20px;
+}
+
+.widget-header h2 {
+    margin: 0;
+    font-weight: 700;
+    font-size: 28px;
+}
+
+.widget-header p {
+    margin: 5px 0 0;
+    font-weight: 300;
+    font-size: 16px;
+    color: #bdc3c7;
+}
+
+.last-update {
+    text-align: right;
+    font-size: 14px;
+}
+
+#refresh-btn {
+    background: none;
+    border: none;
+    color: white;
+    font-size: 24px;
+    cursor: pointer;
+    padding: 0 5px;
+    transition: transform 0.3s ease;
+}
+
+#refresh-btn:hover {
+    transform: rotate(90deg);
+}
+
+.widget-main {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.main-left #current-time {
+    font-size: 64px;
+    font-weight: 700;
+    margin: 0;
+}
+
+.weather-details-small {
+    margin-top: 15px;
+    font-size: 15px;
+    font-weight: 300;
+    line-height: 1.6;
+    color: #ecf0f1;
+}
+
+.main-right {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+#weather-icon {
+    width: 120px;
+    height: 120px;
+    filter: drop-shadow(0 5px 10px rgba(0,0,0,0.3));
+}
+
+#temperature {
+    font-size: 64px;
+    font-weight: 700;
+    margin: 0;
+}
+
+#weather-description {
+    font-size: 18px;
+    font-weight: 400;
+    text-transform: capitalize;
+    margin: -5px 0 5px;
+}
+
+.feels-like {
+    font-size: 15px;
+    font-weight: 300;
+    color: #bdc3c7;
+}
